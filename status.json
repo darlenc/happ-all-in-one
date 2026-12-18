@@ -1,56 +1,57 @@
 {
-  "generated_utc": "2026-12-17 22:01 UTC",
-  "nodes": 68,
+  "generated_utc": "2026-12-18 05:17 UTC",
+  "nodes": 81,
   "sources": {
     "imnocrew": {
       "raw": 0,
       "format_accepted": 0
     },
     "au1rxx": {
-      "raw": 587,
-      "format_accepted": 480
+      "raw": 510,
+      "format_accepted": 411
     },
     "mini": {
       "raw": 100,
       "format_accepted": 83
     },
     "collector": {
-      "raw": 67,
-      "format_accepted": 65
+      "raw": 81,
+      "format_accepted": 81
     },
     "radar": {
-      "raw": 86,
-      "format_accepted": 13
+      "raw": 100,
+      "format_accepted": 25
     }
   },
   "by_source": {
-    "au1rxx": 41,
+    "au1rxx": 40,
     "mini": 54,
-    "collector": 38,
-    "radar": 11
+    "collector": 53,
+    "radar": 13
   },
   "by_protocol": {
     "trojan": 66,
-    "vless": 74,
+    "vless": 90,
     "hysteria2": 4
   },
   "notice": "Static filtering only: not tested from Russia or audited for privacy.",
   "proxy_probe": {
-    "checked_at_utc": "2026-12-17 22:01 UTC",
-    "tested": 144,
-    "passed": 68,
-    "published": 68,
-    "failed": 76,
+    "checked_at_utc": "2026-12-18 05:17 UTC",
+    "tested": 160,
+    "passed": 81,
+    "published": 81,
+    "failed": 79,
     "failures_by_reason": {
-      "proxy_http_failed": 75,
-      "unsupported": 1
+      "proxy_http_failed": 76,
+      "startup_error": 1,
+      "unsupported": 2
     },
     "published_by_protocol": {
-      "vless": 52,
-      "trojan": 12,
+      "vless": 67,
+      "trojan": 10,
       "hysteria2": 4
     },
-    "median_pass_latency_ms": 687,
+    "median_pass_latency_ms": 757,
     "network": "GitHub Actions hosted runner, NOT the user's home/mobile network",
     "description": "HTTPS requests sent through a sing-box local HTTP proxy using each remote node"
   }
